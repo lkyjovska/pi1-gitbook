@@ -1,0 +1,12 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Lenka PI-1 Docs
+  structure:
+    - type: space
+      key: docs
+      title: Proyecto PI-1
+      path: docs
+      default: true
+      content:
+        directory: ./
+        language: es
